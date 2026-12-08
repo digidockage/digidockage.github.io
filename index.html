@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2B323C">
+  <meta name="description" content="digidockage is a collection of software projects, small tools, and experiments. Some solve a practical problem; others are ideas worth trying.">
+  <meta name="color-scheme" content="light dark">
+
+  <title>digidockage — discover, experiment, learn, evolve.</title>
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="/assets/brand/digidockage_favicon.svg">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/brand/favicon_16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/favicon_32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/brand/favicon_48.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/brand/favicon_192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/assets/brand/favicon_512.png">
+  <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="digidockage home">
+        <img
+          src="/assets/brand/digidockage_logo_horizontal_color_transparent.svg"
+          alt="digidockage logo"
+          width="190"
+          height="58"
+        >
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#repositories">Repositories</a>
+        <a href="https://github.com/digidockage">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="page-shell">
+    <section class="intro" aria-labelledby="intro-title">
+      <div class="intro-mark">
+        <img
+          src="/assets/brand/digidockage_logo_vertical_color_transparent.svg"
+          alt="digidockage logo"
+          width="320"
+          height="320"
+          fetchpriority="high"
+        >
+      </div>
+      <div class="intro-copy">
+        <h1 id="intro-title">A collection of software projects, small tools, and experiments.</h1>
+        <p>Some solve a practical problem; others are ideas worth trying. The code is shared in the open so people can use it, fork it, or build on it.</p>
+        <p>Each repository is its own project. Its README has the details, and its licence explains how you can use it.</p>
+        <p class="brand-slogan">discover, experiment, learn, evolve.</p>
+      </div>
+    </section>
+
+    <section id="repositories" class="repositories" aria-labelledby="repositories-title">
+      <div class="section-heading">
+        <h2 id="repositories-title">Repositories</h2>
+        <a href="https://github.com/orgs/digidockage/repositories">All repositories <span aria-hidden="true">↗</span></a>
+      </div>
+      <p class="section-intro">Public repositories from the digidockage organization.</p>
+      <p id="repo-status" class="repo-status" role="status" aria-live="polite">Loading repositories…</p>
+      <ul id="repo-list" class="repo-list" aria-label="Public repositories"></ul>
+      <noscript>
+        <p class="no-script">JavaScript is required to load the repository list. You can browse all public repositories on <a href="https://github.com/orgs/digidockage/repositories">GitHub</a>.</p>
+      </noscript>
+    </section>
+
+    <p class="closing-note">Found a bug or want to change something? Open an issue or pull request in the relevant repository.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>digidockage</span>
+      <div class="footer-links">
+        <a href="https://github.com/digidockage">GitHub</a>
+        <a href="https://github.com/digidockage/brand-assets">Brand assets</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/script.js" defer></script>
+</body>
+</html>

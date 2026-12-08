@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+  <title>Digidockage – favicon</title>
+  <!-- Simplified version: 4 rows and 2 columns of light, legible at 16–48 px. -->
+  <rect width="1000" height="1000" rx="220" fill="#2B323C"/>
+  <g transform="translate(0 -57)">
+  <path fill="#4A88D0" d="M400 330 H600 L500 240 Z"/>
+  <rect x="410" y="330" width="180" height="120" fill="#4A88D0"/>
+  <rect x="455" y="355" width="90" height="70" rx="12" fill="#F6B44A"/>
+  <rect x="360" y="450" width="280" height="50" rx="25" fill="#E07B2A"/>
+  <rect x="400.0" y="520" width="200" height="70" rx="10" fill="#4A88D0"/>
+  <rect x="380.0" y="615" width="240" height="70" rx="10" fill="#E07B2A"/>
+  <rect x="360.0" y="710" width="280" height="70" rx="10" fill="#4A88D0"/>
+  <rect x="340.0" y="805" width="320" height="70" rx="10" fill="#E07B2A"/>
+  <rect x="655" y="355" width="70" height="70" rx="10" fill="#E07B2A"/>
+  <rect x="762.5" y="299.5" width="55" height="55" rx="9" fill="#E07B2A" opacity="0.8"/>
+  <rect x="762.5" y="379.5" width="55" height="55" rx="9" fill="#E07B2A" opacity="0.8"/>
+  <rect x="275" y="355" width="70" height="70" rx="10" fill="#E07B2A"/>
+  <rect x="182.5" y="299.5" width="55" height="55" rx="9" fill="#E07B2A" opacity="0.8"/>
+  <rect x="182.5" y="379.5" width="55" height="55" rx="9" fill="#E07B2A" opacity="0.8"/>
+  </g>
+</svg>
