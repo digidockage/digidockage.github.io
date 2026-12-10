@@ -3,11 +3,38 @@
   const endpoint = `https://api.github.com/orgs/${organization}/repos?type=public&sort=updated&per_page=100`;
   const list = document.getElementById("repo-list");
   const status = document.getElementById("repo-status");
+  const themeToggle = document.querySelector("[data-theme-toggle]");
+  const themeLabel = document.querySelector("[data-theme-label]");
   const excludedRepositories = new Set([
     ".github",
     "digidockage.github.io",
     "brand-assets"
   ]);
+
+  if (themeToggle && themeLabel) {
+    const updateThemeToggle = () => {
+      const activeTheme = document.documentElement.dataset.theme || "dark";
+      const nextTheme = activeTheme === "dark" ? "light" : "dark";
+      themeLabel.textContent = nextTheme === "dark" ? "Dark" : "Light";
+      themeToggle.setAttribute("aria-label", `Switch to ${nextTheme} theme`);
+      themeToggle.title = `Switch to ${nextTheme} theme`;
+    };
+
+    themeToggle.addEventListener("click", () => {
+      const activeTheme = document.documentElement.dataset.theme || "dark";
+      const nextTheme = activeTheme === "dark" ? "light" : "dark";
+
+      document.documentElement.dataset.theme = nextTheme;
+      try {
+        localStorage.setItem("digidockage-theme", nextTheme);
+      } catch (error) {
+        console.warn("Theme preference could not be saved.", error);
+      }
+      updateThemeToggle();
+    });
+
+    updateThemeToggle();
+  }
 
   if (!list || !status) return;
 
