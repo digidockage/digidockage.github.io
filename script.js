@@ -3,6 +3,11 @@
   const endpoint = `https://api.github.com/orgs/${organization}/repos?type=public&sort=updated&per_page=100`;
   const list = document.getElementById("repo-list");
   const status = document.getElementById("repo-status");
+  const excludedRepositories = new Set([
+    ".github",
+    "digidockage.github.io",
+    "brand-assets"
+  ]);
 
   if (!list || !status) return;
 
@@ -14,7 +19,9 @@
   };
 
   const renderRepositories = (repositories) => {
-    const visibleRepositories = repositories.filter((repo) => repo.name !== ".github");
+    const visibleRepositories = repositories.filter(
+      (repo) => !excludedRepositories.has(repo.name)
+    );
 
     if (visibleRepositories.length === 0) {
       status.textContent = "No public repositories to show yet.";
